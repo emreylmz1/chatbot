@@ -1,0 +1,36 @@
+services:
+  belge-asistani:
+    build: .
+    container_name: belge-asistani
+    restart: unless-stopped
+    ports:
+      - "${PORT:-7860}:7860"
+    environment:
+      LLM_DEVICE: ${LLM_DEVICE:-cpu}
+      WEB_PORT: "7860"
+      HF_TOKEN: ${HF_TOKEN:-}
+      REINGEST: ${REINGEST:-false}
+    volumes:
+      - ./documents:/app/documents
+      - ./data:/app/data
+      - model_cache:/root/.cache
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:7860/api/status"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 120s
+
+  # İnternet linki için (opsiyonel): docker compose --profile public up -d
+  cloudflared:
+    profiles: ["public"]
+    image: cloudflare/cloudflared:latest
+    container_name: belge-asistani-tunnel
+    restart: unless-stopped
+    command: tunnel --no-autoupdate --url http://belge-asistani:7860
+    depends_on:
+      belge-asistani:
+        condition: service_healthy
+
+volumes:
+  model_cache:

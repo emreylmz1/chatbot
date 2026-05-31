@@ -1,0 +1,83 @@
+# DeathKO v1453 Fire Drake - High Class Silahlar
+
+## Önemli Kural
+High Class itemlar yalnızca High Class upgrade taşlarıyla basılabilir.
+Middle Class veya Low Class taşlarla upgrade YAPILAMAZ.
+
+## High Class Silah Listesi
+
+### Warrior Silahları
+- Glave
+- Raptor
+- Exceptional Raptor
+- Giantic Axe
+- Hell Breaker
+- Avedon
+- Hanguk Sword
+- Harpoon
+- Totemic Spear
+- Exceptional Totemic Spear
+- Spear of Selfname
+- Lugias
+- Javana Axe
+- Impact
+- Deep Scar
+- Exceptional Deep Scar
+- Graham
+- Exceptional Graham
+- Slayer
+- Two-Handed Sword of Selfname
+- Holy Impact
+- Mace of Selfname
+- Iron Impact
+- Exceptional Iron Impact
+
+### Rogue Silahları
+- Mirage Dagger
+- Shard
+- Exceptional Shard
+- Dagger of Selfname
+- Sherion
+- Dark Vane
+- Cold-Hearted Dagger
+- Mirage
+- Exceptional Mirage
+
+### Mage Silahları
+- Salamander Staff
+- Elixir Staff
+- Exceptional Elixir Staff
+- Staff of Selfname
+- Pole of Selfname
+- Lobo Staff
+- Lycaon Staff
+- Lupus Staff
+- Chaotic Staff
+- Oasis Staff
+- Scorching Staff
+- Ron's Staff
+- Glacier Erenion
+- Lightning Erenion
+- Wrath of Erenion
+
+### Archer Silahları
+- Garp
+- Elysium
+- Hell Blood
+- Iron Crossbow
+- Scorpion Bow
+- Iron Bow
+- Exceptional Iron Bow
+- Bow of Selfname
+- Chitin Bow
+- Enion Bow
+- Helenid
+- Eagle's Eye
+
+### Priest Silahları
+- Lobo Hammer
+- Lycaon Hammer
+- Lupus Hammer
+
+### Kalkan
+- Shield of Selfname

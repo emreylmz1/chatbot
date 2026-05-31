@@ -1,0 +1,31 @@
+### HIGH CLASS ITEM UPGRADE SİSTEMİ VE ORANLARI
+
+Açıklama: Bu oranlar sadece High Class eşyalar ve Blessed Upgrade Scroll (BUS) kullanımı için geçerlidir.
+
+#### 1. High Class - Normal Upgrade Oranları ve Masrafları (Trinasız)
+- +1 -> +2 Upgrade Oranı: %100 | Masraf: 50.000 Coins
+- +2 -> +3 Upgrade Oranı: %100 | Masraf: 100.000 Coins
+- +3 -> +4 Upgrade Oranı: %80  | Masraf: 250.000 Coins
+- +4 -> +5 Upgrade Oranı: %75  | Masraf: 500.000 Coins
+- +5 -> +6 Upgrade Oranı: %40  | Masraf: 1.000.000 Coins
+- +6 -> +7 Upgrade Oranı: %14  | Masraf: 3.000.000 Coins
+- +7 -> +8 Upgrade Oranı: %3   | Masraf: 5.000.000 Coins
+- +8 -> +9 Upgrade Oranı: %1   | Masraf: 7.500.000 Coins
+- +9 -> +10 Upgrade Oranı: %0.5 (Şu an KAPALI durumdadır) | Masraf: 10.000.000 Coins
+
+#### 2. High Class - Trina İle Upgrade Oranları
+- +1 -> +2 Upgrade Oranı: %100 (Trina ile)  | Masraf: 50.000 Coins
+- +2 -> +3 Upgrade Oranı: %100 (Trina ile)  | Masraf: 100.000 Coins
+- +3 -> +4 Upgrade Oranı: %100 (Trina ile)  | Masraf: 250.000 Coins
+- +4 -> +5 Upgrade Oranı: %100 (Trina ile)  | Masraf: 500.000 Coins
+- +5 -> +6 Upgrade Oranı: %75  (Trina ile)  | Masraf: 1.000.000 Coins
+- +6 -> +7 Upgrade Oranı: %25  (Trina ile)  | Masraf: 3.000.000 Coins
+- +7 -> +8 Upgrade Oranı: %7   (Trina ile)  | Masraf: 5.000.000 Coins
+- +8 -> +9 Upgrade Oranı: %3   (Trina ile)  | Masraf: 7.500.000 Coins
+- +9 -> +10 Upgrade Oranı: %1  (Trina ile - Şu an KAPALI durumdadır)
+
+#### 3. High Class - Premium Trina İle Upgrade Oranları
+- +6 -> +7 Upgrade Oranı: %35  (Premium Trina ile) | Masraf: 3.000.000 Coins
+- +7 -> +8 Upgrade Oranı: %10  (Premium Trina ile) | Masraf: 5.000.000 Coins
+- +8 -> +9 Upgrade Oranı: %5   (Premium Trina ile) | Masraf: 7.500.000 Coins
+- +9 -> +10 Upgrade Oranı: %2  (Premium Trina ile - Şu an KAPALI durumdadır)

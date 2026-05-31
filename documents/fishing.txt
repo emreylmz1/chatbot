@@ -1,0 +1,27 @@
+# DeathKO - Fishing (Balıkçılık) Sistemi
+
+## Genel Bilgi
+Mining sistemi DeathKO'da yoktur. Bunun yerine Fishing (Balıkçılık) sistemi aktiftir.
+
+## Golden Fishing
+- Satın Alma: Power Up Store altında 1.750 AB karşılığında satın alınabilir
+- Süre: 28 gün
+
+## Fishing Lokasyonları
+- El Morad Castle — Doda Camp
+- Lufferson Castle — Raon Camp
+
+## Golden Fishing Drop Listesi
+- Fishing Piece (Random: Parchment, Fragment, Gem, Box)
+- Weapon Enchant Scroll
+- Armor Enchant Scroll
+- Hepa Materyalleri
+- Freespin
+- Key of DeathKO
+- Monster Stone
+- DC Flash
+- Exp Flash
+- War Flash
+- Nest Scrap
+- Scrap of Steel
+- Soft Stone

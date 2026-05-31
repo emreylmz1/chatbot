@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+.git/
+.gitignore
+data/
+tools/
+*.md
+terminals/
+assets/
+.env
